@@ -1,12 +1,12 @@
 Welcome to the Seg3D wiki!
 
-Superbuild Dependencies
+# Superbuild Dependencies
 
 * Seg3D
-  * Boost 
+  * Boost (Win32: 1.67, Other: 1.58)
     *   "atomic", "date_time", "exception",  "filesystem",  "regex",  "system", "thread"
   * Boost-Python
-    * Python
+    * Python 3.4.3
   * Qt 5.12
   * Zlib
   * Glew
@@ -14,7 +14,7 @@ Superbuild Dependencies
   * SQLite
   * LibPNG
   * Teem
-  * ITK
-  * Tetgen
+  * ITK (**points to official master. Please change to 5.2 tag**)
+  * Tetgen 1.4.3
   * Eigen
   * ImplicitFunction
